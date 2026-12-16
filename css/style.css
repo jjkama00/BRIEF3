@@ -26,64 +26,70 @@
 /* ===== EN-TÊTE ET MENU ===== */
 
 
-*{
+* {
   overflow-x: hidden;
   overflow-: hidden;
   box-sizing: border-box;
-  margin: 0 ;
+  margin: 0;
 }
 
-.photo-de-fond{
+.photo-de-fond {
 
   height: 804px;
+  filter: brightness(0.5);
   z-index: -3;
-  position: aslute;
-  background-color: black;
-  
+
+
 }
 
-.photo-de-fond{
-  z-index: 3;
-  background-color: black;
-  position: ;
-}
-.option-tache li{
+
+
+.option-tache li {
   display: flex;
   flex-direction: row;
   display: none;
 }
-#barre-taches{
-  background-color: #1E1E1E ;
-  opacity: 85%; 
+
+#barre-taches {
+  background-color: #1E1E1E;
+  opacity: 85%;
   position: absolute;
   width: 100%;
   height: 71.5px;
+  z-index: 1;
 }
 
-.logo-cartodrone{
+.logo-cartodrone {
   display: flex;
- width: 190px;
+  width: 130px;
+  height: 70px;
   position: absolute;
-  z-index: 1;
-  margin-top: ;
+  z-index: 2;
+  margin-top: 2px;
+  ;
+  margin-left: 20px;
 }
-#titre{
+
+#titre {
   z-index: 4;
   position: absolute;
-  margin-top:-680px ;
-  margin-left:20px;
-  padding-left: 10px ;
+  margin-top: -630px;
+  margin-left: 8px;
+  padding-left: 10px;
+  padding-bottom: 490px;
 }
-#titre h1{
+
+#titre h1 {
   color: white;
   font-size: 32px;
-   font-family: "Plus Jakarta Sans", sans-serif;
+  font-family: "Plus Jakarta Sans", sans-serif;
   font-optical-sizing: auto;
-  font-weight:550;
+  font-weight: 550;
   margin-bottom: 20px;
 
 }
-#titre p{
+
+#titre p {
   font-family: "Plus Jakarta Sans", sans-serif;
   font-optical-sizing: auto;
   font-size: 18px;
@@ -92,9 +98,54 @@
   ;
 }
 
-#btn-commencer{
-
+#btn-commencer a {
+  background-color: #92E6A7;
+  text-decoration: none;
+  color: #000000;
+  font-size: 20px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  padding: 12px;
+  border-radius: 15px;
+  margin-top: 45px;
+  margin-left: 15px;
+  position: absolute;
 }
+.liste-acceuil{
+  position: absolute;
+  z-index: 5;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 150px;
+  margin-left: -35px;
+}
+
+#carto,#analy,#real,#recomm{
+  background-color: rgba(223, 216, 216, 0.23);
+  color: #FFFFFF;
+  padding: 10px;
+  border-radius: 15px;
+  font-size: 16px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+#carto{
+width: 292px;
+}
+#analy{
+width: 232px;
+}
+#real{
+  width: 262px;
+}
+#recomm{
+ width: 199px;
+}
+
+
+
 /* ===== CONTENU ===== */
 
 
