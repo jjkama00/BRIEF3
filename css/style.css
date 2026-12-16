@@ -35,10 +35,17 @@
 
 .photo-de-fond{
 
-  height: 934px;
+  height: 804px;
   z-index: -3;
   position: aslute;
+  background-color: black;
   
+}
+
+.photo-de-fond{
+  z-index: 3;
+  background-color: black;
+  position: ;
 }
 .option-tache li{
   display: flex;
