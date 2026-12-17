@@ -25,7 +25,9 @@
 
 /* ===== EN-TÊTE ET MENU ===== */
 
-
+html{
+  scroll-behavior: smooth;
+}
 * {
   overflow-x: hidden;
   overflow-: hidden;
@@ -142,6 +144,71 @@ width: 232px;
 }
 #recomm{
  width: 199px;
+}
+
+.grd-bloc{
+  background-color: green;
+  width: 309px;
+  height: 320px;
+  margin-left: 25px;
+  overflow: hidden;
+  margin-top: 50px;
+  border-radius: 30px;
+  border: 2px solid;
+}
+.my-bloc{
+  background-color: green;
+  width: 280px;
+  height: 154px;
+  margin-top: 15px;
+  margin-left: 15px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 2px solid;
+}
+.pt-bloc{
+  background-color: rgba(8, 24, 8, 0.295);
+  border-color: black;
+  display: flex;
+  flex-direction: row;
+  width: 200px;
+   margin-top: 15px;
+  margin-left: 20px;
+  border-radius: 15px;
+  font-size: 20px;
+  border: 2px solid;
+
+}
+.icone-cartographie{
+width: 40px;
+height: 40px;
+margin-left: 10px;
+
+}
+.disposi{
+  height: 10px;
+  padding: 17px;
+
+}
+.phrase{
+  margin-top: 15px;
+  margin-left: 15px;
+  font-family: "Nunito Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: lighter;
+}
+.pt-bloc p{
+  margin-top: -17px;
+  margin-left: -20px;
+  overflow: hidden;
+  padding: 25px;
+   font-family: "Plus Jakarta Sans", sans-serif;
+  
+  
+}
+
+#menu{
+  background-color: #EEFFF8;
 }
 
 
