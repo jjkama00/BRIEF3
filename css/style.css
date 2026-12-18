@@ -398,11 +398,12 @@ img p {
   margin-top: 19px;
   margin-bottom: 45px;
 }
-
-#tout-bloc {
+.tout-bloc {
+  margin-left: 0%;
+  margin-right: 0%;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-self: center;
 }
 
 .footer {
@@ -423,6 +424,8 @@ img p {
 
 .menuu {
   margin-top: 70px;
+  
+  
 }
 
 .pt-bloc2 {
@@ -434,13 +437,78 @@ img p {
 }
 
 .grd-bloc3 {
-  background: var(--couleur-de-fond-block-3)
+  background: var(--couleur-de-fond-block-3);
+  width: 327px;
+  height: 252px;
+  border-radius: 25px;
+  padding: 25px;
+  overflow: hidden;
+  
+  
+  
+ 
 }
 
 .pt-bloc3 {
-  background: var(--couleur-de-fond-block-2);
+  background:var(--couleur-de-fond-block-2);
   width: 200px;
+  padding: 200px;
+ margin-left: -25px;
+ overflow: hidden;
+ margin-top: 10px;
+
 }
+.btn{
+
+  margin-top: 25px;
+  margin-bottom: 25px;
+padding: 10px;
+  background: var(--couleur-de-fond-block-btn);
+  width:  336px;
+  border-radius: 15px;
+  font-family: var(--police-jakarta);
+  font-weight: bold;
+  font-size: 17px;
+  color: white;
+
+}
+
+.demi-bouton{
+  background: var(--couleur-de-fond-block-3);
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 15px;
+  width: 310px
+  0px;
+}
+.para{
+  font-family: var(--police-nunito) ;
+  font-size: 16px;
+}
+
+.parat{
+  font-family: var(--police-jakarta) ;
+  font-size: 15px;
+}
+
+.image-page{
+
+}
+
+
+.taille-btn2{
+
+  width: 260px
+}
+.taille-btn3{
+   width: 210px
+
+}
+.menuu {
+ 
+}
+
+
 
 
 
