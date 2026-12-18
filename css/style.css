@@ -31,9 +31,13 @@
   --couleur-de-fond-block-1: linear-gradient(#95D5B2 8%,
       #3C805B 57%,
       #6FBB91 80%);
-  --couleur-de-fond-block-2: linear-gradient(#FF5A00 29%,
-      #993600 100%,
-    );
+
+  --couleur-de-fond-block-2: linear-gradient(0.25turn, #FF5A00 29%,
+      #993600 100%);
+  --couleur-de-fond-block-3: linear-gradient(#D0F2DC 12%,
+      #B7E4C7 30%,
+      #ABDDBE 44%, #9FD5B4 69%, #8AC7A2 89% );
+
   --couleur-de-fond-block-btn: linear-gradient(#FF9A00 21%,
       #C67B08 56%,
       #FF9A00 100%);
@@ -61,7 +65,13 @@ html {
 * {
   overflow-x: hidden;
   box-sizing: border-box;
+
   margin: 0;
+}
+
+p {
+  font-family: var(--police-jakarta);
+  font-size: 14px;
 }
 
 .photo-de-fond {
@@ -74,7 +84,7 @@ html {
 }
 
 
-.acc{
+.acc {
   background: var(--couleur-de-fond);
 }
 
@@ -192,7 +202,6 @@ html {
   background: var(--couleur-de-fond-block-1);
   width: 312px;
   height: 320px;
-  margin-left: 25px;
   overflow: hidden;
   margin-top: 50px;
   border-radius: 30px;
@@ -212,12 +221,12 @@ html {
   border-radius: 20px;
   overflow: hidden;
   border: 2px solid #ABDDBE;
-  
+
 }
 
 .pt-bloc {
-  background-color: rgba(8, 24, 8, 0.295);
-  border-color:#ABDDBE;
+  background-color: #2D6A4F;
+  border-color: #ABDDBE;
   display: flex;
   flex-direction: row;
   width: 200px;
@@ -248,28 +257,29 @@ html {
   margin-left: 11px;
   font-family: "Nunito Sans", sans-serif;
   font-optical-sizing: auto;
-  font-weight:400;
-}
-#prems{
-font-family: var(--police-jakarta);
-color: white;
-font-size: 20px;
-font-weight: 500;
+  font-weight: 400;
 }
 
-#secd{
+#prems {
   font-family: var(--police-jakarta);
-color: white;
-font-size: 18px;
-font-style: italic
-;
-font-weight: lighter;
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+#secd {
+  font-family: var(--police-jakarta);
+  color: white;
+  font-size: 18px;
+  font-style: italic;
+  font-weight: lighter;
 
 }
-.block-prems{
+
+.block-prems {
   margin-left: 27px;
   margin-top: 60px;
- 
+
 }
 
 .pt-bloc p {
@@ -281,19 +291,20 @@ font-weight: lighter;
   font-family: "Plus Jakarta Sans", sans-serif;
   font-weight: bold;
   font-size: 15px;
-  color: #D8F3DC ;
+  color: #D8F3DC;
 
 
 }
 
-#menu {
+.menu {
   background: var(--couleur-de-fond);
   padding: 11px;
   overflow: hidden;
-  
+  height: 100%;
+
 }
 
-#menu hr {
+#hr {
   background-color: rgba(0, 0, 0, 0.574);
   width: 94%;
   height: 4px;
@@ -316,7 +327,7 @@ img p {
   text-align: center;
 }
 
-#menu h2 {
+.menu h2 {
   color: #FFFFFF;
   font-size: 27px;
   font-family: "Dancing Script", cursive;
@@ -326,51 +337,111 @@ img p {
   padding-bottom: 10px;
 }
 
-.block{
+.block {
   background: var(--couleur-de-fond-block-1);
-padding: 25px;
-width: 84%;
-margin-bottom: 20px;
-height: 228px;
-border-radius: 15px;
-margin-top: 20px;
-margin-left: 26px;
-font-family: var(--police-jakarta);
-font-size: 15px;
-font-weight:300;
+  padding: 25px;
+  width: 84%;
+  margin-bottom: 20px;
+  height: 228px;
+  border-radius: 15px;
+  margin-top: 20px;
+  margin-left: 26px;
+  font-family: var(--police-jakarta);
+  font-size: 15px;
+  font-weight: 300;
 
 
 }
-.block strong{
+
+.block strong {
   font-weight: 650;
 
 }
-#imap{
+
+#imap {
   text-align: center;
-margin-top: 15px;
-font-size: 24px;
-font-family: var(--police-nunito);
+  margin-top: 15px;
+  font-size: 24px;
+  font-family: var(--police-nunito);
 }
-.foot{
+
+.foot {
   color: white;
   font-family: var(--police-nunito);
   font-size: 13px;
 
 }
-.deux{
+
+.deux {
   position: relative;
-  margin-top: 45px;
-  width: 149px;
+  margin-top: 125px;
+  width: 170px;
   height: 41px;
-  margin-bottom: 35px;
+  margin-bottom: 1px;
   display: flex;
   text-align: justify;
-  
+
 }
 
-#hr{
+#hr2 {
   background-color: white;
+  margin-bottom: 70px;
+  margin-top: 25px;
+  width: 150%;
+  margin-left: 0%;
 }
+
+#avant-footer {
+  font-family: var(--police-jakarta);
+  margin-left: 35px;
+  font-weight: lighter;
+  margin-top: 19px;
+  margin-bottom: 45px;
+}
+
+#tout-bloc {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 100px;
+  color: white;
+  font-family: var(--police-nunito);
+  font-size: 13px;
+  font-weight: lighter;
+
+
+}
+
+.deco {
+  text-decoration: none;
+  color: black;
+}
+
+.menuu {
+  margin-top: 70px;
+}
+
+.pt-bloc2 {
+  margin: 0%;
+  padding: 0%;
+  display: flex;
+  justify-self: center;
+  height: 47px;
+}
+
+.grd-bloc3 {
+  background: var(--couleur-de-fond-block-3)
+}
+
+.pt-bloc3 {
+  background: var(--couleur-de-fond-block-2);
+  width: 200px;
+}
+
 
 
 

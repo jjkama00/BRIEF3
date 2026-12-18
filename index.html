@@ -48,7 +48,7 @@
   <main>
     <Section class="acc">
 
-      <video class="photo-de-fond" src="videos/Créer_une_vidéo_calme_6f173358_t1.8-7.6.mp4" autoplay="true" muted
+      <video class="photo-de-fond" src="videos/Créer_une_vidéo_calme_6f173358_t1.8-7.6.mp4" autoplay muted
         loop></video>
       <div class="voil"></div>
       <div id="titre">
@@ -71,9 +71,9 @@
         <span id="btn-commencer"><a href="#menu">Commencer ↗</a></span>
       </div>
     </Section>
-    <section id="menu">
+    <section class="menu">
       <h2>CartoDrone</h2>
-      <hr>
+      <hr id="hr">
       <div class="block-prems">
       <p id="prems"> Votre terrain a une histoire.</p>
       <p id="secd"> CartoDrone vous aide à la lire.</p>
@@ -86,7 +86,8 @@
       <figure>
         <img class="ima" src="images/photo-1665756868729-a39725b62c47.avif" alt="terrain">
         <p id="imap">FAITES UN CHOIX</p>
-        <div class="grd-bloc">
+      <div id="tout-bloc">
+         <a class="deco" href="pages/cartographie.html"><div class="grd-bloc">
           <div class="my-bloc"><img src="images/Rectangle 25.png" width: 200px; height: 100px;></div>
           <div class="pt-bloc">
             <img class="icone-cartographie" src="images/icons/icon map.svg" alt="">
@@ -94,10 +95,10 @@
           </div>
           <p class="phrase">Survolez votre parcelle avec un drone et un GPS
             pour obtenir une carte précise : limites, pentes et
-            relief.</p>
+            relief.</p></a>
         </div>
 
-        <div class="grd-bloc">
+        <a class="deco" href="pages/fosse.html"><div class="grd-bloc">
           <div class="my-bloc"><img src="images/Rectangle 26.png"></div>
           <div class="pt-bloc">
             <img class="icone-cartographie" src="images/icons/icons sol.svg" alt="">
@@ -105,8 +106,8 @@
           </div>
           <p class="phrase">Creusez une fosse pour observer les couches du sol,
             de la surface jusqu'à la roche.</p>
-        </div>
-        <div class="grd-bloc">
+        </div></a>
+         <a class="deco" href="pages/analyses.html"><div class="grd-bloc">
           <div class="my-bloc"><img src="images/Rectangle 27.png"></div>
           <div class="pt-bloc">
             <img class="icone-cartographie" src="images/icons/icons chimie.svg" alt="">
@@ -114,8 +115,8 @@
           </div>
           <p class="phrase">Mesurez le pH, l'azote, le phosphore et la texture
             pour connaître la vraie fertilité de votre terre.</p>
-        </div>
-        <div class="grd-bloc">
+        </div></a>
+         <a class="deco" href="pages/recommandation.html"><div class="grd-bloc">
           <div class="my-bloc"><img src="images/Rectangle 28.png" alt="" width: 200px; height: 100px;></div>
           <div class="pt-bloc">
             <img class="icone-cartographie" src="images/icons/icons ercommendations.svg" alt="">
@@ -123,19 +124,19 @@
           </div>
           <p class="phrase">Choisissez une culture : nous vous disons si
             elle peut réussir et quels apports ajouter.</p>
-        </div>
-
+        </div></a>
+      </div>
       </figure>
       <section class="foot">
 
         <img class="logo-cartodrone deux" src="images/icons/logo cartodrone.svg" alt="">
-        <p id="avant-footer"> Titre : « Nos rubriques » (à la place de Our Services) <br>
+        <p id="avant-footer"> Nos rubriques <br>
           → Cartographie par drone <br>→ Réalisation de la fosse <br>→ Analyses du sol <br>→ Recommandation de culture
           <br>→ Ressources utiles
         </p>
         <footer>
-          <hr id="hr">
-          <p id="footer">© 2026 CartoDrone. Projet pédagogique réalisé
+          <hr id="hr2">
+          <p class="footer">© 2026 CartoDrone. Projet pédagogique réalisé
             par Kamagate Junior– Digital farming school. Tous droits réservés.</p>
         </footer>
       </section>

@@ -1,43 +1,114 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
+  <meta name="description"
+    content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
   <title>Cartographie — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
   <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html" aria-current="page">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
+    <img class="logo-cartodrone" src="../images/icons/logo cartodrone.svg" alt="">
+    <div id="barre-taches">
+      <nav aria-label="Menu principal">
+        <ul class="option-tache">
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="cartographie.html" aria-current="page">Cartographie</a></li>
+          <li><a href="fosse.html">Fosse pédologique</a></li>
+          <li><a href="analyses.html">Analyses du sol</a></li>
+          <li><a href="recommandation.html">Recommandation</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
   </header>
+  <section class="menu">
+    <section class="menuu">
+      <main class="">
 
-  <main>
-    <h1>Cartographie de la parcelle par drone</h1>
+        <h2>
+          <div class="pt-bloc pt-bloc2">
+            <img class="icone-cartographie" src="../images/icons/icon map.svg" alt="">
+            <p id="fosse-p" class="disposi">CARTOGRAPHIE</p>
+          </div>
+        </h2>
+        <div class="grd-bloc3">
+          <p>La cartographie est la première étape de notre démarche. Avant de creuser une fosse ou de prélever le sol,
+            il faut connaître la parcelle dans son ensemble :
+            sa forme, sa surface, son relief et l'état de sa végétation. Nous l'avons réalisée avec un drone et un GPS.
+          </p>
+          <div class="pt-bloc3"></div>
+        </div>
+        <ol>
+          <span>
+            <li>Planification de la mission</li>
+          </span>
+          <p>Nous avons d'abord délimité la parcelle et préparé un plan de vol : le drone suit des lignes parallèles et
+            prend des photos . Chaque image recouvre en grande partie la précédente, ce qui est indispensable pour
+            assembler la carte ensuite.</p>
+          <figure><img src="../images/Rectangle 35.png" alt="drone">
+            <figure>
+              <ul>
+                <span>
+                  <li>Zone survolée </li>
+                </span>
+                </span>
+                <li>Altitude de vol</li></span>
+                </span>
+                <li>Conditions de vol</li></span>
+              </ul>
+              <span>
+                <li>Collecte des données</li>
+              </span>
+              <p>Le drone a photographié toute la parcelle en suivant le plan de vol. En parallèle, le GPS a servi à
+                relever les coordonnées de points de repère au sol (les coins de la parcelle et quelques points
+                visibles). Ces repères permettent de placer la carte au bon endroit et d'améliorer sa précision.</p>
+              <figure><img src="../images/Rectangle 36.png" alt="recepteur Gps"></figure>
+              <ul>
+                <span>
+                  <li>Materiels</li>
+                </span>
+                <span>
+                  <li>Durée du vol</li>
+                </span>
+              </ul>
+              <span>
+                <li>La carte obtenue et la surface</li>
+              </span>
+              <p>Le traitement donne une <b>orthophoto</b> : une vue aérienne de la parcelle, sans déformation, sur
+                laquelle on peut mesurer les distances et les surfaces. Elle nous sert de base pour choisir
+                l'emplacement des fosses pédologiques et pour repérer les zones où la végétation ou le relief diffèrent.
+              </p>
+              <figure>
+                <div></div>
+                <figcaption>Légende de l'image : Orthophoto de la parcelle obtenue par drone.</figcaption>
+              </figure>
+                <span>Surface mesurée</span>
 
-    <!-- TODO :
-      Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :
-      planification de la mission, collecte, traitement, carte obtenue et surface.
-      Ajoutez votre capsule vidéo et au moins un lien vers une ressource web fiable.
-      Le détail complet va dans docs/rapport-cartographie.md.
-    -->
-  </main>
+              </ul>
 
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
+
+              <div>Notre capsule vidéo</div>
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/OIMS4XD01Ak?si=cioeguGoeRzJlnNn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+
+
+      </main>
+
+       <footer>
+          <hr id="hr2">
+          <p class="footer">© 2026 CartoDrone. Projet pédagogique réalisé
+            par Kamagate Junior– Digital farming school. Tous droits réservés.</p>
+        </footer>
+    </section>
+  </section>
 </body>
+
 </html>
